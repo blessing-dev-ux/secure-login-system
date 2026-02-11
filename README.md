@@ -45,6 +45,23 @@ css/style.css js/showPassword.js
 This project was built to practice real-world backend development using PHP and MySQL.  
 It demonstrates my ability to build secure authentication systems, connect web applications to databases, and structure projects professionally.
 
+## 📸 Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Register Page
+![Register](screenshots/register.png)
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Dashboard / Welcome
+![Login Success](screenshots/login-success.png)
+
+### Database Table
+![Database](screenshots/database.png)
+
 
 ## Developer
 
